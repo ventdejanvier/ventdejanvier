@@ -70,6 +70,17 @@ phuong = {
 
 ---
 
+### contribution snake
+
+<div align="center">
+
+![snake light](https://raw.githubusercontent.com/ventdejanvier/ventdejanvier/output/github-contribution-grid-snake.svg#gh-light-mode-only)
+![snake dark](https://raw.githubusercontent.com/ventdejanvier/ventdejanvier/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
+
+</div>
+
+---
+
 ### achievements
 
 🏅 Quickdraw &nbsp;&nbsp; 🦈 Pull Shark
