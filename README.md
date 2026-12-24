@@ -31,11 +31,3 @@
 <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ventdejanvier&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
 
 </div>
-
-### Contribution activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ventdejanvier/ventdejanvier/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ventdejanvier/ventdejanvier/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/ventdejanvier/ventdejanvier/output/github-contribution-grid-snake.svg" />
-</picture>
