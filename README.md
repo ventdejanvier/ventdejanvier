@@ -1,94 +1,41 @@
 <div align="center">
 
-# Phượng 🐧
+# Phượng
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Playfair+Display&size=18&pause=1000&color=1E3A5F&center=true&vCenter=true&width=500&lines=Python+%C2%B7+ML+%C2%B7+Data+Engineering;Building+things+slowly+and+with+care;Ho+Chi+Minh+City+%F0%9F%87%BB%F0%9F%87%B3)](https://git.io/typing-svg)
+**Data Engineering**
 
-`@ventdejanvier` · 📍 Ho Chi Minh City · UTC +07:00
+<a href="https://www.linkedin.com/in/phuong3001/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/linkedin/linkedin-original.svg" width="23" height="23" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.facebook.com/ventdejanvier"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/facebook/facebook-original.svg" width="23" height="23" alt="Facebook" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:kphuongg3001@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="23" height="23" alt="Email" /></a>
 
 </div>
 
----
+### Tech stack
 
-### about me
+![Python](https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=3776AB) ![SQL](https://img.shields.io/badge/SQL-24292f?style=flat-square&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292f?style=flat-square&logo=postgresql&logoColor=6495ED) ![Spark](https://img.shields.io/badge/Spark-24292f?style=flat-square&logo=apachespark&logoColor=E25A1C) ![Airflow](https://img.shields.io/badge/Airflow-24292f?style=flat-square&logo=apacheairflow&logoColor=00C7D4) ![Kafka](https://img.shields.io/badge/Kafka-24292f?style=flat-square&logo=apachekafka&logoColor=white)
 
-```python
-phuong = {
-    "name"       : "Phượng",
-    "username"   : "ventdejanvier",
-    "location"   : "Ho Chi Minh City 🇻🇳",
-    "interests"  : ["machine learning", "data engineering", "image processing"],
-    "languages"  : ["Python", "Java", "JavaScript", "C#", "SQL"],
-    "currently"  : "learning & building 🐧",
-}
-```
+![Iceberg](https://img.shields.io/badge/Iceberg-24292f?style=flat-square&logo=apacheiceberg&logoColor=8AB4F8) ![Delta Lake](https://img.shields.io/badge/Delta%20Lake-24292f?style=flat-square&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-24292f?style=flat-square&logo=docker&logoColor=2496ED) ![Azure](https://img.shields.io/badge/Azure-24292f?style=flat-square&logoColor=white) ![Trino](https://img.shields.io/badge/Trino-24292f?style=flat-square&logo=trino&logoColor=DD00A1) ![Git](https://img.shields.io/badge/Git-24292f?style=flat-square&logo=git&logoColor=F05032)
 
----
+### Selected projects
 
-### tech stack
+| Project | Focus |
+| :--- | :--- |
+| [**E-commerce Data Lakehouse**](https://github.com/ventdejanvier/ecommerce-data-lakehouse) | Batch pipelines, event tracking and product recommendations. |
+| [**Air Quality Data Lakehouse**](https://github.com/ventdejanvier/aqi-data-lakehouse-project) | Automated AQI ingestion, Iceberg ETL and forecasting. |
+| [**Retail Lakehouse Pipeline**](https://github.com/ventdejanvier/retail-lakehouse-pipeline) | Azure-based Medallion pipeline for 1M+ retail transactions (team project). |
+| [**Sakila Data Warehouse**](https://github.com/ventdejanvier/sakila-data-warehouse) | Dimensional modeling, ETL and OLAP analytics. |
 
-**data & ml**
-
-![Python](https://img.shields.io/badge/Python-0c2340?style=flat-square&logo=python&logoColor=93c5fd)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0c2340?style=flat-square&logo=tensorflow&logoColor=93c5fd)
-![Keras](https://img.shields.io/badge/Keras-0c2340?style=flat-square&logo=keras&logoColor=93c5fd)
-![NumPy](https://img.shields.io/badge/NumPy-0c2340?style=flat-square&logo=numpy&logoColor=93c5fd)
-![OpenCV](https://img.shields.io/badge/OpenCV-0c2340?style=flat-square&logo=opencv&logoColor=93c5fd)
-![Streamlit](https://img.shields.io/badge/Streamlit-1e3a5f?style=flat-square&logo=streamlit&logoColor=bfdbfe)
-![Jupyter](https://img.shields.io/badge/Jupyter-1e3a5f?style=flat-square&logo=jupyter&logoColor=bfdbfe)
-
-**web & backend**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-1e4d8c?style=flat-square&logo=javascript&logoColor=dbeafe)
-![Java](https://img.shields.io/badge/Java-1e4d8c?style=flat-square&logo=openjdk&logoColor=dbeafe)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-1e4d8c?style=flat-square&logo=springboot&logoColor=dbeafe)
-![CSS](https://img.shields.io/badge/CSS-172554?style=flat-square&logo=css3&logoColor=bfdbfe)
-![C#](https://img.shields.io/badge/C%23-172554?style=flat-square&logo=csharp&logoColor=bfdbfe)
-
----
-
-### featured projects
-
-| project | description | stack |
-|---|---|---|
-| [**mnist-digit-recognition**](https://github.com/ventdejanvier/mnist-digit-recognition) ⭐ | nhận dạng chữ số viết tay bằng ANN, deploy qua Streamlit | Python · TensorFlow · Keras · Streamlit |
-| [**digital-image-processing-project**](https://github.com/ventdejanvier/digital-image-processing-project) | lọc ảnh, histogram, phân đoạn, FFT với OpenCV | Python · OpenCV · Jupyter Notebook |
-| [**student-counseling-web**](https://github.com/ventdejanvier/student-counseling-web) | web tư vấn sinh viên – JS frontend, Spring Boot backend | JavaScript · Java · Spring Boot · SQL |
-| [**winforms-paint-app**](https://github.com/ventdejanvier/winforms-paint-app) | ứng dụng vẽ desktop dạng Paint trên Windows Forms | C# · WinForms |
-
----
-
-### github stats
+### GitHub activity
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ventdejanvier&show_icons=true&hide_border=true&bg_color=0c2340&title_color=93c5fd&icon_color=bfdbfe&text_color=bfdbfe)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ventdejanvier&layout=compact&hide_border=true&bg_color=0c2340&title_color=93c5fd&text_color=bfdbfe)
-
-</div>
-
----
-
-### contribution snake
-
-<div align="center">
-
-![snake light](https://raw.githubusercontent.com/ventdejanvier/ventdejanvier/output/github-contribution-grid-snake.svg#gh-light-mode-only)
-![snake dark](https://raw.githubusercontent.com/ventdejanvier/ventdejanvier/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=ventdejanvier&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ventdejanvier&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
 
 </div>
 
----
+### Contribution activity
 
-### achievements
-
-🏅 Quickdraw &nbsp;&nbsp; 🦈 Pull Shark
-
----
-
-<div align="center">
-
-*ventdejanvier · ho chi minh city · open to collaborating ✦*
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ventdejanvier/ventdejanvier/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ventdejanvier/ventdejanvier/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/ventdejanvier/ventdejanvier/output/github-contribution-grid-snake.svg" />
+</picture>
